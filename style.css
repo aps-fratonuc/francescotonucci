@@ -92,12 +92,12 @@ nav details ul a{padding:9px 12px;font-weight:500}
 @media (max-width:860px){.doors{grid-template-columns:1fr}}
 
 /* linea del tempo */
-.time{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:0;border-top:2px solid var(--ink)}
+.time{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:0;border-top:2px solid var(--ink)}
 .time li{position:relative;padding:22px 18px 0 0}
 .time li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--paper2);border:2px solid var(--red)}
 .time b{display:block;font:700 28px/1 var(--slab);margin-bottom:8px}
 .time span{font-size:14.5px;color:var(--soft);display:block;max-width:24ch}
-@media (max-width:900px){.time{grid-template-columns:1fr;border-top:0;border-left:2px solid var(--ink);margin-left:6px}.time li{padding:0 0 22px 24px}.time li::before{top:4px;left:-7px}}
+@media (max-width:900px){.time{grid-auto-flow:row;grid-template-columns:1fr;border-top:0;border-left:2px solid var(--ink);margin-left:6px}.time li{padding:0 0 22px 24px}.time li::before{top:4px;left:-7px}}
 
 /* galleria Frato */
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px;margin-top:34px}
