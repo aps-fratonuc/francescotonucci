@@ -18,11 +18,10 @@ Ogni pagina è una cartella con un `index.html`, così **gli indirizzi italiani 
 - `404.html`: pagina non trovata
 - `style.css`: stile condiviso
 - `img/`: immagini (vedi `img/LEGGIMI.md`)
-- `files/`: documenti scaricabili (bibliografia completa in PDF)
 
 ## Testi e immagini
 
-I testi vengono dalla cartella Drive «2. Segreteria/Siti Web/FrancescoTonucci.it»: biografia, biografia fotografica (44 foto con didascalie), «La storia di Frato» con le 10 tavole commentate, premi, curriculum breve e bibliografia (con il PDF completo in `files/`). Sono tradotti in tutte le 9 lingue.
+I testi vengono dalla cartella Drive «2. Segreteria/Siti Web/FrancescoTonucci.it»: biografia, biografia fotografica (44 foto con didascalie), «La storia di Frato» con le 9 tavole commentate, premi, curriculum breve e bibliografia. Sono tradotti in tutte le 9 lingue.
 
 ## Da completare
 
