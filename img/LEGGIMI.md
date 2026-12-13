@@ -1,11 +1,14 @@
 # Immagini
 
-Caricare qui le immagini con questi nomi: compaiono da sole al posto dei riquadri tratteggiati.
+Immagini ottimizzate per il web (lato lungo massimo 1200–1400 px), ricavate dalla cartella
+«Siti Web/FrancescoTonucci.it» su Google Drive.
 
-| File | Dove compare |
+| File | Contenuto |
 |---|---|
-| `frato-01.jpg` … `frato-10.jpg` | Tavole di Frato (home e pagina Frato), nell'ordine del sito attuale |
-| `frato-titolo.jpg` | Disegno «Senza titolo» in apertura della pagina Frato |
-| `bio-1942.jpg`, `bio-campo.jpg`, `bio-lodi.jpg` | Foto della Biografia |
+| `frato-01.jpg` … `frato-10.jpg` | Le dieci tavole commentate nella pagina Frato. **Manca `frato-03.jpg` (La vestizione)**: nella cartella c'è al suo posto «Le uscite per conoscere» (salvata come `frato-uscite-per-conoscere.jpg`). |
+| `bio-01.jpg` … `bio-44.jpg` | Biografia fotografica, con i numeri delle didascalie |
+| `francesco-*.jpg`, `ritratto.jpg` | Foto di Francesco |
+| `frato-copertina.jpg`, `frato-ill1.jpg` | Illustrazioni di Frato |
+| `cdb-scuola-soli.jpg` | Cartello «A scuola ci andiamo da soli» |
 
-Consigli: JPG o WebP, lato lungo 1600 px, sfondo bianco della carta lasciato com'è.
+Per aggiungere o sostituire un'immagine basta caricare un file con lo stesso nome.
