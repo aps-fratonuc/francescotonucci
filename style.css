@@ -1,7 +1,7 @@
 /* francescotonucci.it: stile condiviso da tutte le pagine.
-   Idea: «carta e inchiostro» come le tavole di Frato. Fondo carta, testo inchiostro,
-   un solo rosso (lo stesso di Changing Cities), titoli Roboto Slab, testo Inter. */
-:root{color-scheme:light;--paper:#f7f3ea;--paper2:#efe8d9;--card:#fffdf8;--ink:#1f2124;--soft:#5b5e63;--line:#ddd4c2;--red:#a8482a;--red2:#7a3318;--blue:#1667b3;--sun:#e9a93b;
+   Idea: «carta e inchiostro» in tonalità blu. Fondo azzurro chiaro, testo blu notte,
+   accento blu (lo stesso di Changing Cities), titoli Roboto Slab, testo Inter. */
+:root{color-scheme:light;--paper:#f3f7fb;--paper2:#e3edf6;--card:#ffffff;--ink:#16263a;--soft:#4f6073;--line:#cfdce9;--red:#1667b3;--red2:#124f8a;--blue:#1667b3;--sun:#e9a93b;
   --slab:'Roboto Slab',Georgia,serif;--sans:Inter,system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
@@ -17,7 +17,7 @@ img{max-width:100%;display:block}
 .narrow>*:not(.gal):not(.doors):not(.subnav){max-width:780px}
 .band{padding-block:clamp(56px,7vw,96px)}
 .band.alt{background:var(--paper2)}
-.band.ink{background:var(--ink);color:#f3efe6}.band.ink a{color:#f2b9a6}.band.ink .kick{color:#f2b9a6}
+.band.ink{background:var(--ink);color:#eaf2fa}.band.ink a{color:#9cc8f2}.band.ink .kick{color:#9cc8f2}
 .kick{display:block;font:700 12.5px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
 .lead{font-size:clamp(18px,1.6vw,21px);color:var(--soft)}
 .sr{position:absolute;left:-9999px}
@@ -31,7 +31,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 
 /* intestazione */
-header{position:sticky;top:0;z-index:20;background:rgba(247,243,234,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:20;background:rgba(243,247,251,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 header .in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px}
 .logo{display:flex;align-items:baseline;gap:12px;text-decoration:none;color:var(--ink)}
 .logo b{font:700 22px/1 var(--slab)}
@@ -43,7 +43,7 @@ nav a[aria-current]{color:var(--red);box-shadow:inset 0 -2px 0 var(--red)}
 nav details{position:relative}
 nav summary{list-style:none}nav summary::-webkit-details-marker{display:none}
 nav summary::after{content:"";display:inline-block;width:6px;height:6px;margin-left:8px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:translateY(-3px) rotate(45deg)}
-nav details ul{position:absolute;top:100%;left:0;display:block;min-width:250px;background:var(--card);border:1px solid var(--line);box-shadow:0 12px 30px rgba(0,0,0,.08);padding:8px}
+nav details ul{position:absolute;top:100%;left:0;display:block;min-width:250px;background:var(--card);border:1px solid var(--line);box-shadow:0 12px 30px rgba(16,40,70,.10);padding:8px}
 nav details ul a{padding:9px 12px;font-weight:500}
 .lang{font:700 12.5px/1 var(--sans);letter-spacing:.08em;border:1.5px solid var(--line);padding:8px 10px!important;margin-left:8px}
 .menu-btn{display:none;background:none;border:0;padding:10px;cursor:pointer;color:var(--ink)}
@@ -64,8 +64,8 @@ nav details ul a{padding:9px 12px;font-weight:500}
 @media (max-width:860px){.hero .in{grid-template-columns:1fr}}
 
 /* tavole (disegni di Frato): cornice di carta; l'immagine compare quando il file esiste in img/ */
-.tav{margin:0;background:var(--card);border:1px solid var(--line);padding:clamp(14px,2vw,22px);box-shadow:0 1px 0 var(--line),0 18px 40px -24px rgba(60,40,10,.35)}
-.tav .ph{position:relative;aspect-ratio:var(--r,4/3);background:repeating-linear-gradient(-45deg,transparent 0 9px,rgba(168,72,42,.06) 9px 10px),var(--paper);display:grid;place-items:center;overflow:hidden}
+.tav{margin:0;background:var(--card);border:1px solid var(--line);padding:clamp(14px,2vw,22px);box-shadow:0 1px 0 var(--line),0 18px 40px -24px rgba(16,40,70,.30)}
+.tav .ph{position:relative;aspect-ratio:var(--r,4/3);background:repeating-linear-gradient(-45deg,transparent 0 9px,rgba(22,103,179,.07) 9px 10px),var(--paper);display:grid;place-items:center;overflow:hidden}
 .tav .ph span{font:600 12px/1.3 var(--sans);color:var(--soft);letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:12px}
 .tav .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--card)}
 .tav figcaption{margin-top:12px;font-size:13.5px;line-height:1.45;color:var(--soft)}
@@ -75,7 +75,7 @@ nav details ul a{padding:9px 12px;font-weight:500}
 /* tre porte */
 .doors{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
 .door{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);padding:28px 26px;text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s}
-.door:hover{transform:translateY(-3px);box-shadow:0 16px 34px -20px rgba(60,40,10,.4);color:var(--ink)}
+.door:hover{transform:translateY(-3px);box-shadow:0 16px 34px -20px rgba(16,40,70,.35);color:var(--ink)}
 .door svg{width:46px;height:46px;margin-bottom:18px}
 .door h3{font-size:22px}
 .door p{color:var(--soft);font-size:15.5px;flex:1}
@@ -106,7 +106,7 @@ nav details ul a{padding:9px 12px;font-weight:500}
 .awards{list-style:none;margin:28px 0 0;padding:0}
 .awards li{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
 .awards .y{font:700 17px/1.4 var(--slab);color:var(--red)}
-.band.ink .awards li{border-color:rgba(255,255,255,.14)}.band.ink .awards .y{color:#f2b9a6}
+.band.ink .awards li{border-color:rgba(255,255,255,.14)}.band.ink .awards .y{color:#9cc8f2}
 
 /* due colonne */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:start}
@@ -134,13 +134,13 @@ nav details ul a{padding:9px 12px;font-weight:500}
 .contact div{background:var(--card);border:1px solid var(--line);padding:24px}
 .contact h3{font-size:15px;letter-spacing:.1em;text-transform:uppercase;font-family:var(--sans);color:var(--red)}
 .band.ink .contact div{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.14)}
-.band.ink .contact h3{color:#f2b9a6}
+.band.ink .contact h3{color:#9cc8f2}
 
 /* piede */
-footer{background:var(--ink);color:#cfcac0;font-size:14.5px;padding-block:48px 36px}
+footer{background:var(--ink);color:#c4d2e1;font-size:14.5px;padding-block:48px 36px}
 footer .in{display:grid;grid-template-columns:2fr 1fr 1fr;gap:34px}
 footer b{color:#fff;font-family:var(--slab);font-size:18px}
-footer a{color:#e6dfd2}footer a:hover{color:#fff}
+footer a{color:#dbe7f3}footer a:hover{color:#fff}
 footer ul{list-style:none;margin:0;padding:0}footer li{margin-bottom:6px}
-footer .small{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-size:13px;color:#9d998f}
+footer .small{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-size:13px;color:#8fa3b8}
 @media (max-width:760px){footer .in{grid-template-columns:1fr}}

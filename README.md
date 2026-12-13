@@ -1,6 +1,6 @@
 # francescotonucci.it
 
-Proposta di nuovo sito per **francescotonucci.it**, oggi su Google Sites. Sito statico, senza dipendenze, pubblicabile con GitHub Pages dal ramo `main`. Grafica «carta e inchiostro» coerente con [Changing Cities](https://www.changingcities.eu): stessi caratteri (Roboto Slab e Inter) e stesso rosso.
+Proposta di nuovo sito per **francescotonucci.it**, oggi su Google Sites. Sito statico, senza dipendenze, pubblicabile con GitHub Pages dal ramo `main`. Grafica «carta e inchiostro» in tonalità blu, coerente con [Changing Cities](https://www.changingcities.eu): stessi caratteri (Roboto Slab e Inter) e stesso blu.
 
 ## Struttura
 
