@@ -200,3 +200,5 @@ footer .small{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
 .biblio details li{padding:3px 0}
 .stack-figs{display:grid;gap:26px}
 .hero-photo{transform:rotate(1deg)}
+.biblio .buy{display:inline-block;margin-left:8px;font-size:13px;font-weight:600;color:var(--soft);white-space:nowrap}
+.biblio .buy a{color:var(--red)}
